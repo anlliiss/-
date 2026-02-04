@@ -1,0 +1,2 @@
+Чтобы запустить проект, нужно скачать https://nodejs.org/en/download , вставить файл в папку и открыть Visual Studio Code, Node.js нужен, чтобы запускать JavaScript вне браузера, чтобы открыть проект, нужно написать в терминале сначала "Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass",
+после загрузки "npm install", потом "npm run start", после этого скопировать адрес и всатвить в браузер.

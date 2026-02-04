@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Type Skate — онлайн-магазин скейтбордов</title>
+  <link rel="stylesheet" href="/css/main.css">
+  <link rel="stylesheet" href="/css/header.css">
+  <link rel="stylesheet" href="/css/home.css">
+</head>
+<body>
+  <header class="site-header">
+  <div class="container">
+    <div class="header-row">
+      <a class="brand" href="/index.html">
+        <img src="https://i.pinimg.com/736x/e7/fb/23/e7fb2385afc7e8340cf244c6e8cdcfc7.jpg" alt="Type Skate">
+        <div class="brand-title">Type Skate</div>
+      </a>
+
+      <nav class="nav">
+        <a class="nav-link" href="/index.html" data-nav="index.html">Главная</a>
+        <a class="nav-link" href="/gallery.html" data-nav="gallery.html">Каталог</a>
+        <a class="nav-link" href="/constructor.html" data-nav="constructor.html">Конструктор</a>
+      </nav>
+
+      <div class="userbox" id="userbox">
+        <span class="hello" id="hello" style="display:none;"></span>
+        <a class="btn btn-secondary" id="loginBtn" href="/auth.html">Войти</a>
+        <button class="btn btn-ghost" id="logoutBtn" style="display:none;" type="button">Выйти</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="card">
+          <h1>Онлайн-магазин скейтбордов + 3D конструктор</h1>
+          <p>Выбирай скейт, меняй цвет деки, добавляй стикеры и сохраняй дизайн в базе.</p>
+          <div class="actions">
+            <a class="btn btn-primary btn-wide" href="/gallery.html">Перейти в каталог</a>
+            <a class="btn btn-secondary btn-wide" href="/constructor.html">Открыть конструктор</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>Популярные скейты</h2>
+        <div class="grid products-grid" id="productsGrid">
+    <article class="card product-card">
+      <img src="img\5454096128321196745.jpg" alt="Type Street Classic">
+      <h3>Type Street Classic</h3>
+      <div class="meta">
+        <span class="price">8 990 руб.</span>
+        <a class="btn btn-secondary" href="/constructor.html?product=1">Настроить</a>
+      </div>
+    </article>
+  
+    <article class="card product-card">
+      <img src="img/5359787708882031541.jpg" alt="Red Flame Pro">
+      <h3>Red Flame Pro</h3>
+      <div class="meta">
+        <span class="price">9 990 руб.</span>
+        <a class="btn btn-secondary" href="/constructor.html?product=2">Настроить</a>
+      </div>
+    </article>
+  
+    <article class="card product-card">
+      <img src="img\5359787708882031542.jpg"alt="Minimal White">
+      <h3>Minimal White</h3>
+      <div class="meta">
+        <span class="price">7 990 руб.</span>
+        <a class="btn btn-secondary" href="/constructor.html?product=3">Настроить</a>
+      </div>
+    </article>
+  
+    <article class="card product-card">
+      <img src="img\5359787708882031543.jpg" alt="Urban Blue">
+      <h3>Urban Blue</h3>
+      <div class="meta">
+        <span class="price">8 590 руб.</span>
+        <a class="btn btn-secondary" href="/constructor.html?product=4">Настроить</a>
+      </div>
+    </article>
+  
+    <article class="card product-card">
+      <img src="img\5469654883574156279.jpg" alt="Green Park Edition">
+      <h3>Green Park Edition</h3>
+      <div class="meta">
+        <span class="price">9 990 руб.</span>
+        <a class="btn btn-secondary" href="/constructor.html?product=5">Настроить</a>
+      </div>
+    </article>
+  
+    <article class="card product-card">
+      <img src="img\5359787708882031545.jpg" alt="Yellow Pop">
+      <h3>Yellow Pop</h3>
+      <div class="meta">
+        <span class="price">7 550 руб.</span>
+        <a class="btn btn-secondary" href="/constructor.html?product=6">Настроить</a>
+      </div>
+    </article>
+  </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/nav.js"></script>
+  <!-- <script src="/js/products.js"></script> -->
+</body>
+</html>

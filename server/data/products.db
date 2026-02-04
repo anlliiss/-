@@ -1,0 +1,7 @@
+{"id":3,"modelKey":"skate3","name":"Minimal White","priceCents":6499,"imageUrl":"https://images.unsplash.com/photo-1520975958225-6d21b3c0017b?auto=format&fit=crop&w=1200&q=50","createdAt":"2025-12-23T20:16:02.484Z","_id":"9ED0CKfTBtus5Gbp"}
+{"id":2,"modelKey":"skate2","name":"Red Flame Pro","priceCents":7999,"imageUrl":"/img/2.jpg","createdAt":"2025-12-23T20:16:02.484Z","_id":"9vWemh6E8MsNUYjn"}
+{"id":1,"modelKey":"skate1","name":"Type Street Classic","priceCents":6999,"imageUrl":"/img/1.jpg","createdAt":"2025-12-23T20:16:02.483Z","_id":"eHiOqQFSsTVhoQfG"}
+{"id":5,"modelKey":"skate2","name":"Green Park Edition","priceCents":7599,"imageUrl":"https://images.unsplash.com/photo-1520975958225-6d21b3c0017b?auto=format&fit=crop&w=1200&q=40","createdAt":"2025-12-23T20:16:02.484Z","_id":"hi6Pv1S5QjpdXKmZ"}
+{"id":6,"modelKey":"skate3","name":"Yellow Pop","priceCents":6899,"imageUrl":"https://images.unsplash.com/photo-1520975958225-6d21b3c0017b?auto=format&fit=crop&w=1200&q=35","createdAt":"2025-12-23T20:16:02.484Z","_id":"lVKGNN9p0a3JDfQE"}
+{"id":4,"modelKey":"skate1","name":"Urban Blue","priceCents":7299,"imageUrl":"https://images.unsplash.com/photo-1520975958225-6d21b3c0017b?auto=format&fit=crop&w=1200&q=45","createdAt":"2025-12-23T20:16:02.484Z","_id":"qNYdGkxRumEJBpoM"}
+{"$$indexCreated":{"fieldName":"id","unique":true,"sparse":false}}

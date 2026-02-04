@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Вход / Регистрация — Type Skate</title>
+  <link rel="stylesheet" href="/css/main.css">
+  <link rel="stylesheet" href="/css/header.css">
+  <link rel="stylesheet" href="/css/auth.css">
+</head>
+<body>
+  <header class="site-header">
+  <div class="container">
+    <div class="header-row">
+      <a class="brand" href="/index.html">
+        <img src="https://i.pinimg.com/736x/e7/fb/23/e7fb2385afc7e8340cf244c6e8cdcfc7.jpg" alt="Type Skate">
+        <div class="brand-title">Type Skate</div>
+      </a>
+
+      <nav class="nav">
+        <a class="nav-link" href="/index.html" data-nav="index.html">Главная</a>
+        <a class="nav-link" href="/gallery.html" data-nav="gallery.html">Каталог</a>
+        <a class="nav-link" href="/constructor.html" data-nav="constructor.html">Конструктор</a>
+      </nav>
+
+      <div class="userbox" id="userbox">
+        <span class="hello" id="hello" style="display:none;"></span>
+        <a class="btn btn-secondary" id="loginBtn" href="/auth.html">Войти</a>
+        <button class="btn btn-ghost" id="logoutBtn" style="display:none;" type="button">Выйти</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+  <main class="auth-wrap">
+    <div class="container">
+      <div class="card auth-card">
+        <h1>Аккаунт</h1>
+
+        <div class="tabs">
+          <button class="tab active" type="button" data-tab="login">Вход</button>
+          <button class="tab" type="button" data-tab="register">Регистрация</button>
+        </div>
+
+        <div class="error" id="authError"></div>
+        <div class="success" id="authSuccess"></div>
+
+        <form class="form active" id="loginForm">
+          <div class="field">
+            <label for="loginEmail">Email</label>
+            <input id="loginEmail" type="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="loginPassword">Пароль</label>
+            <input id="loginPassword" type="password" autocomplete="current-password" required>
+          </div>
+          <button class="btn btn-primary btn-wide" type="submit">Войти</button>
+          
+        </form>
+
+        <form class="form" id="registerForm">
+          <div class="field">
+            <label for="regNickname">Никнейм</label>
+            <input id="regNickname" type="text" required>
+          </div>
+          <div class="field">
+            <label for="regEmail">Email</label>
+            <input id="regEmail" type="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="regPassword">Пароль</label>
+            <input id="regPassword" type="password" minlength="4" required>
+          </div>
+          <button class="btn btn-primary btn-wide" type="submit">Зарегистрироваться</button>
+          
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/nav.js"></script>
+  <script src="/js/auth.js"></script>
+</body>
+</html>

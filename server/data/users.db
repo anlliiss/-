@@ -1,0 +1,6 @@
+{"email":"san4es@list.ru","nickname":"san43s","passwordHash":"$2a$10$PP9Y5sYyVxu64pe6yWyoYOev9ZQEDtH8J6zTWsCQIP6GkrJiECMNu","createdAt":"2026-01-24T20:35:58.684Z","_id":"4N9C0vqOVoTZiHgR"}
+{"email":"sansan@list.ru","nickname":"sansan","passwordHash":"$2a$10$CCqyCqw0ngD8afraa5aq7.R9CS0oJBMml8sxf5apCJEnaTVSMX3DS","createdAt":"2026-01-30T06:58:05.738Z","_id":"cn8toRrcuorcLPtP"}
+{"email":"san4es2405@list.ru","nickname":"san43ss","passwordHash":"$2a$10$5d..sJbBJ0EWCqBY4o0gmub.w59fxkbNroZ1r.Z.C/.68t8WnaWOi","createdAt":"2026-01-21T06:58:56.674Z","_id":"d3C82AQo3tLpq0aE"}
+{"email":"san4es24@list.ru","nickname":"san43s","passwordHash":"$2a$10$pjRA/ER9d49H/4Zig9UCyeYFMFHmTQfCIvZycZO.Apjq/YrXx8d7K","createdAt":"2026-01-15T17:30:55.185Z","_id":"zgkuCO0yaUn7IqUQ"}
+{"$$indexCreated":{"fieldName":"email","unique":true,"sparse":false}}
+{"$$indexCreated":{"fieldName":"email","unique":true}}

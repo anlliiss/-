@@ -1,0 +1,29 @@
+.auth-wrap { padding: 32px 0; }
+.auth-card { max-width: 520px; margin: 0 auto; }
+.auth-card h1 { font-size: 22px; margin-bottom: 12px; }
+.tabs { display: flex; gap: 10px; margin: 10px 0 16px; }
+.tab {
+  background: #444;
+  color: #fff;
+  border: 0;
+  padding: 10px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  flex: 1;
+}
+.tab.active { background: #af4c4c; }
+.form { display: none; }
+.form.active { display: block; }
+.field { margin-bottom: 12px; }
+.field label { display: block; color: #ddd; margin-bottom: 6px; font-size: 13px; }
+.field input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #555;
+  background: #2c2c2c;
+  color: #fff;
+}
+.hint { color: #bbb; font-size: 12px; margin-top: 8px; }
+.error { color: #ffb4b4; margin-top: 10px; font-size: 13px; display: none; }
+.success { color: #b8ffb8; margin-top: 10px; font-size: 13px; display: none; }
